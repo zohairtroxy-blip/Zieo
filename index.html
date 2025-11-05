@@ -1,0 +1,281 @@
+<button onclick="document.body.style.backgroundColor='#ff4444'">غير اللون الأحمر</button>
+
+<button onclick="document.body.style.backgroundColor='#44ff44'">غير اللون الأخضر</button>
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+  <title>صفحتي على Google</title>
+
+  <style>
+    body {
+      font-family: Arial;
+      text-align: center;
+      margin-top: 50px;
+    }
+  </style>
+
+</head>
+
+<body>
+
+  <h1>مرحبا!</h1>
+
+  <p>هاد الصفحة صاوبتها من الهاتف 😎</p>
+
+</body>
+
+</html><button onclick="alert('واو! ضغطت الزر 😎')">اضغط هنا</button>
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+  <title>تابع Mainoo على تيكتوك 😎</title>
+
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #f02fc2, #6094ea);
+      color: #fff;
+      text-align: center;
+      overflow-x: hidden;
+    }
+
+    h1 {
+      margin-top: 50px;
+      font-size: 3em;
+      animation: glow 1.5s ease-in-out infinite alternate;
+    }
+
+    @keyframes glow {
+      0% {
+        text-shadow: 0 0 10px #fff, 0 0 20px #ff0;
+      }
+
+      50% {
+        text-shadow: 0 0 20px #fff, 0 0 40px #ff0;
+      }
+
+      100% {
+        text-shadow: 0 0 10px #fff, 0 0 20px #ff0;
+      }
+    }
+
+    button {
+      margin: 20px;
+      padding: 15px 30px;
+      font-size: 1.2em;
+      border: none;
+      border-radius: 10px;
+      background: #ff005c;
+      color: #fff;
+      cursor: pointer;
+      transition: transform 0.3s, background 0.3s;
+    }
+
+    button:hover {
+      transform: scale(1.2) rotate(5deg);
+      background: #ff0;
+      color: #000;
+    }
+
+    iframe {
+      margin: 20px 0;
+      width: 80%;
+      height: 500px;
+      border: none;
+      border-radius: 15px;
+    }
+  </style>
+
+</head>
+
+<body>
+
+  <h1>تابع Mainoo على تيكتوك 😎</h1>
+
+  <p>شوف الفيديو الرائع ديالي!</p>
+
+  <!-- الفيديو من رابطك -->
+
+  <iframe src="https://www.tiktok.com/embed/v/ZSyUjxUY6/" allowfullscreen></iframe>
+
+  <br>
+
+  <button onclick="window.open('https://www.tiktok.com/@mainoo0077','_blank')">تابعني على تيكتوك</button>
+
+</body>
+
+</html>
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+  <title>Mainoo TikTok 😎</title>
+
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+      overflow: hidden;
+      text-align: center;
+      background: linear-gradient(120deg, #0f2027, #203a43, #2c5364);
+      transition: background 3s;
+    }
+
+    h1 {
+      margin-top: 50px;
+      font-size: 3em;
+      animation: glow 2s infinite alternate;
+    }
+
+    @keyframes glow {
+      0% {
+        color: #fff;
+        text-shadow: 0 0 5px #fff, 0 0 15px #ff0;
+      }
+
+      50% {
+        color: #ff0;
+        text-shadow: 0 0 15px #ff0, 0 0 30px #fff;
+      }
+
+      100% {
+        color: #fff;
+        text-shadow: 0 0 5px #fff, 0 0 15px #ff0;
+      }
+    }
+
+    #quote {
+      font-size: 1.5em;
+      margin: 20px;
+      animation: moveText 5s linear infinite alternate;
+    }
+
+    @keyframes moveText {
+      0% {
+        transform: translateX(-20px);
+      }
+
+      100% {
+        transform: translateX(20px);
+      }
+    }
+
+    button {
+      padding: 15px 30px;
+      font-size: 1.2em;
+      border: none;
+      border-radius: 10px;
+      background: #ff005c;
+      color: #fff;
+      cursor: pointer;
+      transition: transform 0.3s, background 0.3s;
+    }
+
+    button:hover {
+      transform: scale(1.2) rotate(5deg);
+      background: #ff0;
+      color: #000;
+    }
+
+    .floating {
+      position: absolute;
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      animation: float 5s ease-in-out infinite;
+      opacity: 0.7;
+    }
+
+    @keyframes float {
+      0% {
+        transform: translateY(0) translateX(0);
+      }
+
+      50% {
+        transform: translateY(-200px) translateX(150px);
+      }
+
+      100% {
+        transform: translateY(0) translateX(0);
+      }
+    }
+
+    iframe {
+      margin: 20px auto;
+      width: 80%;
+      height: 400px;
+      border: none;
+      border-radius: 15px;
+    }
+  </style>
+
+</head>
+
+<body>
+
+  <h1>Mainoo 😎</h1>
+
+  <p id="quote">شوف الفيديوهات وتابعني على تيكتوك!</p>
+
+  <!-- فيديو TikTok -->
+
+  <blockquote class="tiktok-embed" cite="https://www.tiktok.com/@mainoo0077/video/7223439000000000000" data-video-id="7223439000000000000" style="max-width:605px;min-width:325px;">
+    <section></section>
+  </blockquote>
+
+  <blockquote class="tiktok-embed" cite="https://www.tiktok.com/@mainoo0077/video/7223439000000000001" data-video-id="7223439000000000001" style="max-width:605px;min-width:325px;">
+    <section></section>
+  </blockquote>
+
+  <script async src="https://www.tiktok.com/embed.js"></script>
+
+  <button onclick="window.open('https://www.tiktok.com/@mainoo0077','_blank')">تابعني على تيكتوك</button>
+
+  <!-- دوائر عائمة -->
+
+  <div class="floating" style="top:100px; left:50px; background:#ff4500;"></div>
+
+  <div class="floating" style="top:250px; left:200px; background:#1e90ff;"></div>
+
+  <div class="floating" style="top:350px; left:300px; background:#ff1493;"></div>
+
+  <script>
+    // اقتباسات تحفيزية عشوائية
+    const quotes = [
+      "ابدأ الآن، الأفضل لم يأتِ بعد!",
+      "ثق بنفسك، أنت قادر على كل شيء!",
+      "لا تنتظر الفرصة، اصنعها بنفسك!",
+      "كل يوم فرصة جديدة!",
+      "النجاح يأتي مع المثابرة!"
+    ];
+    setInterval(() => {
+      const q = quotes[Math.floor(Math.random() * quotes.length)];
+      document.getElementById('quote').innerText = q;
+    }, 5000);
+    // تغيير الخلفية كل 5 ثواني
+    const colors = [
+      "linear-gradient(120deg,#0f2027,#203a43,#2c5364)",
+      "linear-gradient(120deg,#ff7e5f,#feb47b)",
+      "linear-gradient(120deg,#00f260,#0575e6)",
+      "linear-gradient(120deg,#f953c6,#b91d73)",
+      "linear-gradient(120deg,#ff6a00,#ee0979)"
+    ];
+    setInterval(() => {
+      document.body.style.background = colors[Math.floor(Math.random() * colors.length)];
+    }, 5000);
+  </script>
+
+</body>
+
+</html>
